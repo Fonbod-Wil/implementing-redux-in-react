@@ -1,0 +1,40 @@
+import { FETCH_REQUEST, FETCH_SUCCESS, ERROR } from './ProductsTypes'
+
+const initialState={
+    loading:false,
+    products:[],
+    error:false
+}
+
+const productReducer=(state=initialState,action)=>{
+
+    switch(action.type){
+
+        case FETCH_REQUEST:
+            return{
+                ...state,
+                loading:true
+            } 
+
+        case FETCH_SUCCESS:
+            return {
+                ...state,
+                loading:false,
+                products:action.payload
+            } 
+
+        case ERROR:
+            return {
+                ...state,
+                loading:false,
+                error:false
+            }
+
+        default:
+            return state
+
+
+
+    }
+ }
+  export default productReducer

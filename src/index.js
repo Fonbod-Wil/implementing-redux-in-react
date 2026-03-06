@@ -1,0 +1,6 @@
+export { orderBurger } from './components/redux/burger/BurgerActions'
+export { orderPizza } from './components/redux/Pizza/PizzaAction'
+export { fetchProducts } from './components/redux/products/ProductsAction'
+export { fetchProductsRequest } from './components/redux/products/ProductsAction'
+export { fetchProductsSuccess } from './components/redux/products/ProductsAction'
+export { fetchProductsError } from './components/redux/products/ProductsAction'
