@@ -1,0 +1,48 @@
+.container {
+  max-width: 320px;
+  margin: 18px auto;
+  background: linear-gradient(180deg, #fff7ed 0%, #fff1e0 100%);
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 6px 18px rgba(31, 41, 55, 0.12);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+}
+
+.text {
+  font-size: 18px;
+  color: #1f2937;
+  margin: 0;
+  text-align: center;
+  font-weight: 600;
+}
+
+.btn {
+  background: linear-gradient(90deg, #ff7a18, #ffb347);
+  color: white;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 8px;
+  font-weight: 700;
+  cursor: pointer;
+  box-shadow: 0 6px 14px rgba(255, 122, 24, 0.18);
+  transition: transform 120ms ease, box-shadow 120ms ease, opacity 120ms ease;
+}
+
+.btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 24px rgba(255, 122, 24, 0.22);
+}
+
+.btn:active {
+  transform: translateY(0);
+  opacity: 0.95;
+}
+
+@media (max-width: 420px) {
+  .container { max-width: 92%; padding: 16px; }
+  .text { font-size: 16px; }
+  .btn { padding: 10px 14px; }
+}
