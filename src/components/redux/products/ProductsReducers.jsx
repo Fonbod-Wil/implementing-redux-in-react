@@ -1,5 +1,6 @@
 import { FETCH_REQUEST, FETCH_SUCCESS, ERROR } from './ProductsTypes'
 
+
 const initialState={
     loading:false,
     products:[],
@@ -14,20 +15,20 @@ const productReducer=(state=initialState,action)=>{
             return{
                 ...state,
                 loading:true
-            } 
+            }
 
         case FETCH_SUCCESS:
             return {
                 ...state,
                 loading:false,
                 products:action.payload
-            } 
+            }
 
         case ERROR:
             return {
                 ...state,
                 loading:false,
-                error:false
+                error:action.payload
             }
 
         default:

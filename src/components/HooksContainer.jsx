@@ -2,7 +2,7 @@ import { useSelector, useDispatch } from 'react-redux'
 import { orderPizza } from './redux/Pizza'
 
 function HooksContainer() {
-  const pizzaBase = useSelector(state => state.pizzaBase)
+  const pizzaBase = useSelector(state => state.pizzaBase.pizzaBase)
   const dispatch = useDispatch()
 
   return (

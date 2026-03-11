@@ -4,15 +4,17 @@ import './App.css'
 import BurgerBox from './components/BurgerBox'
 import PizzaBox from './components/PizzaBox'
 import CustomerChoice from './components/Customerchoice'
+import ProductsContainers from './components/ProductsContainers'
 
 function App() {
   return (
     <div>
       <Provider store={store}>
-        <BurgerBox />
-         <PizzaBox />
+        {/*<BurgerBox />*/}
+        {/* <PizzaBox />*/}
+        {/*<CustomerChoice />*/}
 
-         <CustomerChoice />
+       <ProductsContainers />
 
       </Provider>
     </div>

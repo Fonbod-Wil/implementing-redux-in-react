@@ -1,7 +1,4 @@
-const PRODUCTS_TYPES = {
-    FETCH_REQUEST:'FETCH_REQUEST',
-    FETCH_SUCCESS:'FETCH_SUCCESS',
-    ERROR:'ERROR'
-}
-
-export default PRODUCTS_TYPES
+/// ProductsTypes.jsx
+export const FETCH_REQUEST = 'FETCH_REQUEST';
+export const FETCH_SUCCESS = 'FETCH_SUCCESS';
+export const ERROR = 'ERROR';

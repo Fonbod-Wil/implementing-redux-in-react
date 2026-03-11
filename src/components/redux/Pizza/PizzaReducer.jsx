@@ -7,16 +7,16 @@ const initialState={
 
    const pizzareducer=(state=initialState, action)=>{
     switch(action.type){
-        case 'ORDER_PIZZA': 
+        case 'ORDER_PIZZA':
         return{
             ...state,
             pizzaBase: state.pizzaBase-1
         }
 
-        default: 
+        default:
             return state
     }
 
-    
+
 }
- export default pizzareducer; 
+ export default pizzareducer;
